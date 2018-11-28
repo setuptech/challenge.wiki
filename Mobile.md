@@ -75,6 +75,7 @@ Production ready solution that you are proud of.
 ### Technical Requirement
 * Source code must be stored in a git repository (you can send us github or bitbucket link)
 * For public repos:
+
   - Avoid words `setuptech` and `challenge`
   - Do not copy-paste any part of this file (task, API documentation, etc.)
   - This is needed to prevent other candidates from finding your solution
