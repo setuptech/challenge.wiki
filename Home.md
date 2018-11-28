@@ -87,4 +87,4 @@ Production ready solution that you are proud of.
 ### Wireframe
 For reference only, you can be creative with design and UI/UX features. 
 
- ![](https://drive.google.com/a/setup.technology/file/d/1Y0SkSoJha15uYaeb-Xse07_X2UFWxU8k/view?usp=sharing)
+![UX/UI](https://fv6.failiem.lv/thumb_show.php?i=8dwzuj7p&view) ![Details UX/UI](https://fv6.failiem.lv/thumb_show.php?i=yzhnc8c7&view)
