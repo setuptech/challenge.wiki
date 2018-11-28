@@ -69,7 +69,7 @@ As an user I want to be able to see a list of my mails, including mail attachmen
 * Show details when user select an item in the list.
 * Show photo slider on details screen based on the provided attachment mail photos
 
-### What we expect from you?
+### What we expect exactly?
 Production ready solution that you are proud of.
 
 ### Technical Requirement
