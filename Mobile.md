@@ -8,7 +8,7 @@ As an user I want to be able to see a list of my mails, including mail attachmen
 ### Get list of Mails
 
 * Protocol `HTTPS`
-* Hostname 
+* Hostname `https://mail-management.dev01.squaredbyte.com`
 * Method `GET`
 * Endpoint `/api/letterlist`
 *  Query String Parameters
