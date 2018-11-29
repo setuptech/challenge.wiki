@@ -4,8 +4,8 @@
 ### Business Requirement
 As an user I want to be able to see a list of my mails, including mail attachment photo, title and date. I also want to be able to see the mail details on the details screen and full description when I click on the mails list item.
 
-### API Specification
-### Get list of Mails
+### API Clarification
+### Get Mails
 
 * Protocol `HTTP`
 * Hostname `assessment.dev01.squaredbyte.com`
@@ -18,10 +18,10 @@ As an user I want to be able to see a list of my mails, including mail attachmen
       * Data type: Integer.
     - limit
 
-      *  Description: Number of items requested
+      *  Description: Number of mails requested
       *  Data type: Integer.
 
- * Response example: HTTP code 200
+ * API Response example: HTTP code 200
 
           [
              {
@@ -73,23 +73,24 @@ As an user I want to be able to see a list of my mails, including mail attachmen
 * Show photo slider on details screen based on the provided attachment mail photos
 
 ### What we expect exactly?
-Production ready solution that you are proud of.
+Production ready solution at your utmost level.
 
 ### Technical Requirement
-* Source code must be stored in a git repository (you can send us github or bitbucket link)
+* Source code must be stored in a github/gitlab repository
 * For public repos:
 
-  - Avoid words `setuptech` and `challenge`
+  - Avoid words `setuptech`,`mobile`,`mails` and `challenge` in your projects
   - Do not copy-paste any part of this file (task, API documentation, etc.)
-  - This is needed to prevent other candidates from finding your solution
+  
 * App should cache mails (Cached mails should be available offline)
 * Could retrieve up to maximum 20 items per API call
-* Candidates are free to use any libraries
-* Storyboard or XIB is not allowed (Create UI with code only)
-*  Must write in the latest Xcode version
+* You are free to use any libraries/Wrappers
+* Storyboard or XIB is not allowed
+* Create UI(Layout) using code only
+* Must write in the latest Xcode version
 
 ### Wireframe
-For reference only, you can be creative with design and UI/UX features. 
+These UI/UX are for reference only, you can be creative with designs and UI/UX features. 
 
 ![List UX/UI](https://fv6.failiem.lv/thumb_show.php?i=8dwzuj7p&view)
 ![Details UX/UI](https://fv6.failiem.lv/thumb_show.php?i=yzhnc8c7&view)
