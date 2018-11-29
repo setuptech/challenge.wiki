@@ -7,10 +7,10 @@ As an user I want to be able to see a list of my mails, including mail attachmen
 ### API Specification
 ### Get list of Mails
 
-* Protocol `HTTPS`
-* Hostname `https://mail-management.dev01.squaredbyte.com`
+* Protocol `HTTP`
+* Hostname `assessment.dev01.squaredbyte.com`
 * Method `GET`
-* Endpoint `/api/letterlist`
+* Endpoint `/api/public-letter-list`
 *  Query String Parameters
     - offset
 
@@ -21,47 +21,50 @@ As an user I want to be able to see a list of my mails, including mail attachmen
       *  Description: Number of items requested
       *  Data type: Integer.
 
- * Response example: HTTP code 200[
+ * Response example: HTTP code 200
 
-
-            {
-                "id": 41,
-                "title": "test",
-                "subject": "6g",
-                "destino": "gu",
-                "photo": [
-                    "https://mail-management.dev01.squaredbyte.com/upload/5bfe5e90662de.jpg"
-                ],
-                "document_number": 53,
-                "deadline": "2018-11-30 00:00:00",
-                "status": "Pending",
-                "created_at": "2018-11-28 09:23:28",
-                "event": "create",
-                "destination": "Tiago Pereira",
-                "destination_type": "User",
-                "perform_by": "admin admin",
-                "letter_id": 41
-            },
-            {
-                "id": 40,
-                "title": "Hello",
-                "subject": "Test",
-                "destino": "345",
-                "photo": [
-                    "https://mail-management.dev01.squaredbyte.com/upload/5bfe5aeec4541.jpg"
-                ],
-                "document_number": 45,
-                "deadline": "2018-11-23 00:00:00",
-                "status": "Pending",
-                "created_at": "2018-11-28 09:07:58",
-                "event": "create",
-                "destination": "Recursos Humanos",
-                "destination_type": "Department",
-                "perform_by": "admin admin",
-                "letter_id": 40
-            },
-    ...
-]  
+          [
+             {
+            "id": 4,
+            "title": "Title 1",
+            "subject": "Subject of Title One",
+            "destino": "Albufeira",
+            "photo": [
+                "http://assessment.dev01.squaredbyte.com/upload/5bffc01643fde.png"
+            ],
+            "document_number": 2,
+            "deadline": "2018-11-28 16:27:00",
+            "status": "Pending",
+            "created_at": "2018-11-29 10:31:50",
+            "event": "create",
+            "destination": "Web Development",
+            "destination_type": "Department",
+            "perform_by": "admin admin",
+            "letter_id": 4
+        },
+        {
+            "id": 6,
+            "title": "Title 1",
+            "subject": "subject of test one",
+            "destino": "Almada",
+            "photo": [
+                "http://assessment.dev01.squaredbyte.com/upload/5bffc0ca44c7b.png",
+                "http://assessment.dev01.squaredbyte.com/upload/5bffc0ca560e9.png",
+                "http://assessment.dev01.squaredbyte.com/upload/5bffc0ca66c06.png"
+            ],
+            "document_number": 1,
+            "deadline": "2018-11-28 16:27:00",
+            "status": "Pending",
+            "created_at": "2018-11-29 10:34:50",
+            "event": "create",
+            "destination": "admin admin",
+            "destination_type": "User",
+            "perform_by": "admin admin",
+            "letter_id": 6
+        },
+       ...
+       ]
+    
 
 ###  User Requirements
 * Retrieve list of mails from the API
