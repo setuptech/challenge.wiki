@@ -87,6 +87,7 @@ Production ready solution at your utmost level.
 * You are free to use any libraries/Wrappers
 * Storyboard or XIB is not allowed
 * Create UI(Layout) using code only
+* Layout must fit all Devices(Universal)
 * Must write in the latest Xcode version
 
 ### Wireframe
