@@ -92,4 +92,4 @@ For reference only, you can be creative with design and UI/UX features. 
 ![Details UX/UI](https://fv6.failiem.lv/thumb_show.php?i=yzhnc8c7&view)
 
 
-### Do you have any Questions? We love to get back to you soon with answers: techchallenge@setup.technology 
+### Do you have any Questions? We love to get back soon with answers: techchallenge@setup.technology 
