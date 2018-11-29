@@ -82,19 +82,23 @@ Production ready solution at your utmost level.
   - Avoid words `setuptech`,`mobile`,`mails` and `challenge` in your projects
   - Do not copy-paste any part of this file (task, API documentation, etc.)
   
-* App should cache mails (Cached mails should be available offline)
-* Could retrieve up to maximum 20 items per API call
+* App should cache mails (Cached mails should be available in offline)
+* Could fetch up to maximum 20 mails per API call
 * You are free to use any libraries/Wrappers
 * Storyboard or XIB is not allowed
 * Create UI(Layout) using code only
-* Layout must fit all Devices(Universal)
+* Layout must fit in all Devices(Universal)
 * Must write in the latest Xcode version
 
 ### Wireframe
 These UI/UX are for reference only, you can be creative with designs and UI/UX features. 
 
-![List UX/UI](https://fv6.failiem.lv/thumb_show.php?i=8dwzuj7p&view)
-![Details UX/UI](https://fv6.failiem.lv/thumb_show.php?i=yzhnc8c7&view)
+![List UX/UI](https://files.fm/thumb_show.php?i=ug7m3xw9&view)
+
+
+
+![Details UX/UI](https://files.fm/thumb_show.php?i=vd9dzj4a&view)
+
 
 
 ### Any Questions? We love to get back soon with answers: techchallenge@setup.technology 
