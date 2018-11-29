@@ -93,12 +93,13 @@ Production ready solution at your utmost level.
 ### Wireframe
 These UI/UX are for reference only, you can be creative with designs and UI/UX features. 
 
+<table>
+<tr border=0>
+<td border=0><img src="https://user-images.githubusercontent.com/45398704/49221463-6a484300-f403-11e8-8518-50d234c8ccba.jpg" width="420px"  /></td>
+<td border=0><img  src="https://user-images.githubusercontent.com/45398704/49221457-61f00800-f403-11e8-911b-f9af06f4ad1c.jpg" width="420px"/></td>
+</tr>
+</table>
 
-![mail list](https://user-images.githubusercontent.com/45398704/49221463-6a484300-f403-11e8-8518-50d234c8ccba.jpg)
-
-
-
-![Details](https://user-images.githubusercontent.com/45398704/49221457-61f00800-f403-11e8-911b-f9af06f4ad1c.jpg)
 
 
 
