@@ -2,7 +2,7 @@
 
 ## Background
 
-Here in SETUP TECH, we are developing a platform for real-time data update to end users. As a software engineer in SETUP TECH, you have to provide a reliable backend system and complete web application to clients. Your task here is to develop a web application so as to end users can chat directly in real-time and to implement four endpoints for Custom Mobile App to establish/create connection with system, to show available(active) users and to send a message and load/get old message list for a target user.
+Here in SETUP TECH, we are developing a platform for real-time data update to end users. As a software engineer in SETUP TECH, you have to provide a reliable backend system and complete web application to clients. Your task here is to develop a web application so as to end users can chat directly in real-time and to implement three endpoints for Custom Mobile App to login the system, to send a message and load/get old message list for a target user.
 
 ## Technical Requirement
 
@@ -16,13 +16,16 @@ Here in SETUP TECH, we are developing a platform for real-time data update to en
 8. The solution must be production ready.
 9. Avoid over-engineering.
 
-## Change Specification
+## Challenge Specification
 
 ###  Web Application 
 
 1. User friendly Interface will be bonus
+
 2. End user will see the active users who are using the system right now
+
 3. They can send/receive message in real-time
+
 4. Synchronisation with Mobile Application Backend system. 
 
 ### API Endpoints
@@ -30,16 +33,66 @@ Here in SETUP TECH, we are developing a platform for real-time data update to en
 1. Must be a RESTful HTTP API listening to port 8080
 
 2. The API must implement 3 endpoints with path, method, request and response body as specified
-
- - One endpoint to login (see sample)
-    * To login, the API client must provide his info
-    * The API response is an object containing the active users in system right now
+  
+   - One endpoint to login (see sample)
+      * To login, the API client must provide his info
+      * The API response is an object containing the active users in system right now
  
-- One endpoint to send a text message (see sample)
+   - One endpoint to send a text message (see sample)
 
-   * API responds with a success message
+     * API responds with a success message
 
-- One endpoint to list/load all message (see sample)
+   - One endpoint to list/load all message (see sample)
 
 3. All responses should be in json format no matter in success or failure situations.
 
+# Api interface example
+
+**Login**
+
+* Method: POST
+
+* URL path: /login
+
+* Request body:
+  
+   ```
+   {
+  "email": "example@email.com",
+  "password": "12345678"
+   }
+   ```
+
+
+* Response:
+
+  Header: `HTTP 200` Body:
+
+  ```
+  {
+   [
+    {
+     "name":"Full Name",
+     "email":"example@email.com"
+    },
+    {
+     "name":"Full Name",
+     "email":"example@email.com"
+    }
+    .
+    .
+    .
+    .
+    .
+   ]
+  }
+  ```
+  or
+
+  Header: HTTP <HTTP_CODE> Body:
+
+  ```
+    {
+    "error": "ERROR_DESCRIPTION"
+    }
+  ```
