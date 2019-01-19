@@ -10,7 +10,7 @@ Here in SETUP TECH, we are developing a platform for real-time data update to en
 2. You must provide a `start.sh` bash script at the root of the project, which should setup all relevant applications. It must work on Linux, MacOS.
 3. We prefer the following language/platform: `PHP`, `Node.js`.
 4. A Database must be used (at SETUP TECH we use mostly MySQL) but PostgreSQL is strongly requested for the challenge. The DB installation & initialisation must be done in `start.sh`.
-5. Candidate must submit the project as a git repository (github.com, bitbucket.com, gitlab.com). Repository must avoid containing words `setuptech`, `setuptechchallenge` and `challenge` if it's a public repo.
+5. You must submit the project as a git repository (github.com, bitbucket.com, gitlab.com). Repository must avoid containing words `setuptech`, `setuptechchallenge` and `challenge` if it's a public repo.
 6. Having unit/integration tests is a strong bonus.
 7. Code should be modular, each module should focus on doing one thing and do it well.
 8. The solution must be production ready.
