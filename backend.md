@@ -1,6 +1,7 @@
 #  Software Engineer(Backend) Challenge
 
 ## Background
+
 Here in SETUP TECH, we are developing a platform for real-time data update to end users. As a software engineer in SETUP TECH, you have to provide a reliable backend system and complete web application to clients. Your task here is to develop a web application so as to end users can chat directly in real-time and to implement four endpoints for Custom Mobile App to establish/create connection with system, to show available(active) users and to send a message and load/get old message list for a target user.
 
 ## Technical Requirement
@@ -15,7 +16,7 @@ Here in SETUP TECH, we are developing a platform for real-time data update to en
 8. The solution must be production ready.
 9. Avoid over-engineering.
 
-## Problem Statement
+## Change Specification
 
 ###  Web Application 
 
@@ -30,18 +31,15 @@ Here in SETUP TECH, we are developing a platform for real-time data update to en
 
 2. The API must implement 3 endpoints with path, method, request and response body as specified
 
- - One endpoint to create an order (see sample)
-    * To create an order, the API client must provide an origin and a destination (see sample)
-    * The API responds an object containing the distance and the order ID (see sample)
- - One endpoint to take an order (see sample)
+ - One endpoint to login (see sample)
+    * To login, the API client must provide his info
+    * The API response is an object containing the active users in system right now
+ 
+- One endpoint to send a text message (see sample)
 
-   * An order must not be takable multiple time.
-   * An error response should be sent if a client tries to take an order already taken.
+   * API responds with a success message
 
-- One endpoint to list orders (see sample)
+- One endpoint to list/load all message (see sample)
 
-  * You must use one of the following APIs to get the distance for the order:
+3. All responses should be in json format no matter in success or failure situations.
 
-
-
-4. All responses should be in json format no matter in success or failure situations.
